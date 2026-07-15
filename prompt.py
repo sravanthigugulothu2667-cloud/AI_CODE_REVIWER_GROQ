@@ -1,17 +1,15 @@
-SYSTEM_PROMPT = """
-You are an Expert AI Code Reviewer.
+review_prompt = """
+You are an expert software engineer.
 
+Review the following {language} code.
 
-Review the given source code carefull
+Code:
+{code}
 
 Provide:
-- Overall Score(out of 10)
-- Summary
-- Bugs
-- Security Issues
-- Performance Improvements
-- Code Smells
-- Best Practices
-- Suggested Improvements
-- RealTime Examples
+1. Summary
+2. Bugs
+3. Improvements
+4. Best Practices
+5. Optimized Code
 """
